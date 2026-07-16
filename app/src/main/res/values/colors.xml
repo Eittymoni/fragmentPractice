@@ -2,4 +2,27 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- OREBI Theme -->
+    <color name="orebi_background">#FFFFFF</color>
+    <color name="orebi_title">#212121</color>
+    <color name="orebi_subtitle">#757575</color>
+    <color name="orebi_button">#212121</color>
+    <color name="orebi_accent">#FF6B35</color>
+
+    <color name="orebi_primary">#212121</color>
+
+
+    <color name="orebi_surface">#F8F8F8</color>
+    <color name="orebi_border">#EAEAEA</color>
+
+    <color name="orebi_success">#4CAF50</color>
+    <color name="orebi_warning">#FF9800</color>
+    <color name="orebi_error">#F44336</color>
+
+    <color name="orebi_price">#000000</color>
+    <color name="orebi_old_price">#9E9E9E</color>
+    <color name="orebi_discount">#FF3D00</color>
+
+    <color name="orebi_rating">#FFC107</color>
 </resources>
